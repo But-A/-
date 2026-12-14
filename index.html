@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07130e" />
+    <meta
+      name="description"
+      content="გზა მკვლევი — ციფრული ბოტანიკური ლაბორატორია. აღმოაჩინე მცენარეების სამყარო."
+    />
+    <title>გზა მკვლევი — Botanical Lab</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fira+Sans:wght@300;400;500;600;700&family=Noto+Serif+Georgian:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="ambient-glow"></div>
+    <div class="noise-overlay"></div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+      <a href="#home" class="logo">
+        <span class="logo-symbol">✳</span>
+        <span>გზა მკვლევი<span class="logo-dot">.</span></span>
+      </a>
+
+      <div class="nav-status">
+        <span class="status-light"></span>
+        BOTANICAL SYSTEM ONLINE
+      </div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">მთავარი</a>
+        <a href="#guide">ბიბლიოთეკა</a>
+        <a href="#seasons">სეზონები</a>
+        <a href="#about">ჩვენ შესახებ</a>
+      </nav>
+
+      <a href="#guide" class="nav-action">კვლევის დაწყება ↗</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="მენიუს გახსნა">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="hero-grid"></div>
+
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>ციფრული ბოტანიკური ლაბორატორია</span>
+          </div>
+
+          <div class="hero-index">FIELD STUDY / 001</div>
+
+          <h1>
+            აღმოაჩინე<br />
+            ბუნების <em>კოდი.</em>
+          </h1>
+
+          <p class="hero-description">
+            მცენარეები ცოცხალი სისტემებია, რომლებსაც საკუთარი ენა აქვთ.
+            შეისწავლე მათი სამყარო, აღმოაჩინე ბუნების კანონები და ისწავლე
+            სიცოცხლის შენარჩუნება.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#guide" class="primary-button">
+              დაიწყე კვლევა <span>↗</span>
+            </a>
+            <a href="#about" class="secondary-button">
+              ჩვენი მისია <span>↓</span>
+            </a>
+          </div>
+
+          <div class="hero-bottom">
+            <div>
+              <span class="data-label">KNOWLEDGE DATABASE</span>
+              <strong>48 <small>თავი</small></strong>
+            </div>
+            <div>
+              <span class="data-label">RESEARCH AREAS</span>
+              <strong>07 <small>მიმართულება</small></strong>
+            </div>
+            <div>
+              <span class="data-label">NATURE MODE</span>
+              <strong class="online-text">ACTIVE</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+
+          <div class="plant-core">
+            <div class="plant-glow"></div>
+
+            <img
+              src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=1000&q=90"
+              alt="მწვანე ტროპიკული მცენარე"
+              class="hero-plant-image"
+            />
+
+            <div class="plant-crosshair crosshair-one"></div>
+            <div class="plant-crosshair crosshair-two"></div>
+          </div>
+
+          <div class="floating-data data-top">
+            <span class="data-dot"></span>
+            BIOLOGICAL SYSTEM
+            <strong>STABLE</strong>
+          </div>
+
+          <div class="floating-data data-bottom">
+            <span>SPECIMEN № 001</span>
+            <strong>MONSTERA</strong>
+            <small>MONITORING ACTIVE</small>
+          </div>
+
+          <div class="vertical-text">THE SCIENCE OF GROWING</div>
+        </div>
+
+        <div class="hero-scroll">
+          <span></span>
+          SCROLL TO EXPLORE
+        </div>
+      </section>
+
+      <!-- INTRO -->
+      <section class="intro section-padding">
+        <div class="section-label"><span>01</span> / ჩვენი ფილოსოფია</div>
+
+        <div class="intro-grid">
+          <h2>
+            ბუნების საიდუმლო<br />
+            <em>დაკვირვებაშია.</em>
+          </h2>
+
+          <div class="intro-text">
+            <p>
+              მცენარის მოვლა მეცნიერებაა. სინათლე, წყალი, ნიადაგი და ტემპერატურა
+              ქმნის რთულ სისტემას, რომლის გაგებაც მცენარეს ჯანმრთელად ზრდაში
+              ეხმარება.
+            </p>
+
+            <a href="#guide" class="text-link">
+              აღმოაჩინე ცოდნის ბიბლიოთეკა ↗
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- GUIDE -->
+      <section class="guide-section section-padding" id="guide">
+        <div class="section-heading">
+          <div>
+            <div class="section-label">
+              <span>02</span> / ცოდნის მონაცემთა ბაზა
+            </div>
+
+            <h2>შეისწავლე <em>ცოცხალი სამყარო.</em></h2>
+          </div>
+
+          <div class="chapter-count">
+            <span class="count-indicator"></span>
+            07 მიმართულება · 48 თავი
+          </div>
+        </div>
+
+        <div class="guide-tools">
+          <div class="search-box">
+            <span>⌕</span>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="მოძებნე მცენარე, თემა ან მოვლის რჩევა..."
+            />
+            <span class="search-shortcut">SEARCH</span>
+          </div>
+
+          <div class="filter-buttons" id="filterButtons">
+            <button class="filter-btn active" data-filter="all">ყველა</button>
+            <button class="filter-btn" data-filter="basics">საფუძვლები</button>
+            <button class="filter-btn" data-filter="care">მოვლა</button>
+            <button class="filter-btn" data-filter="garden">ბაღი</button>
+            <button class="filter-btn" data-filter="health">ჯანმრთელობა</button>
+          </div>
+        </div>
+
+        <div class="guide-grid" id="guideGrid">
+          <!-- სტატიების ბარათები შეიქმნება JavaScript-ით -->
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <span>✳</span>
+          <p>ამ ძიებით მასალა ვერ მოიძებნა.</p>
+        </div>
+      </section>
+
+      <!-- FEATURE -->
+      <section class="feature-section">
+        <div class="feature-image">
+          <div class="feature-image-overlay"></div>
+
+          <div class="feature-image-content">
+            <span>BOTANICAL ARCHIVE / 002</span>
+            <span class="feature-number">THE ROOT SYSTEM</span>
+          </div>
+        </div>
+
+        <div class="feature-content">
+          <div class="section-label"><span>03</span> / მთავარი პრინციპი</div>
+
+          <h2>
+            სიცოცხლე<br />
+            იწყება <em>ფესვებიდან.</em>
+          </h2>
+
+          <p>
+            ფესვები მცენარის საფუძველია. ნიადაგის სტრუქტურა, დრენაჟი, ჟანგბადი
+            და ტენიანობა განსაზღვრავს, რამდენად ჯანმრთელად განვითარდება მცენარე.
+          </p>
+
+          <a href="#guide" class="primary-button"> შეისწავლე საფუძვლები ↗ </a>
+
+          <div class="feature-code">BIO / ROOT / 001</div>
+        </div>
+      </section>
+
+      <!-- SEASONS -->
+      <section class="season-section section-padding" id="seasons">
+        <div class="section-label"><span>04</span> / ბუნების რიტმი</div>
+
+        <div class="section-heading">
+          <h2>ოთხი სეზონი.<br /><em>ერთი ცოცხალი სისტემა.</em></h2>
+
+          <p>
+            მცენარის საჭიროებები იცვლება გარემოსთან ერთად. შეისწავლე სეზონური
+            ციკლები.
+          </p>
+        </div>
+
+        <div class="season-grid">
+          <article class="season-card spring">
+            <span class="season-number">01 / SPRING</span>
+            <span class="season-symbol">✿</span>
+            <h3>გაზაფხული</h3>
+            <p>ახალი ზრდა, გადარგვა და მცენარის გამოღვიძება.</p>
+            <span class="season-period">მარტი — მაისი</span>
+          </article>
+
+          <article class="season-card summer">
+            <span class="season-number">02 / SUMMER</span>
+            <span class="season-symbol">☼</span>
+            <h3>ზაფხული</h3>
+            <p>მორწყვა, სიცხისგან დაცვა და მზის კონტროლი.</p>
+            <span class="season-period">ივნისი — აგვისტო</span>
+          </article>
+
+          <article class="season-card autumn">
+            <span class="season-number">03 / AUTUMN</span>
+            <span class="season-symbol">❋</span>
+            <h3>შემოდგომა</h3>
+            <p>მომზადება სიცივისთვის და სეზონური მოვლა.</p>
+            <span class="season-period">სექტემბერი — ნოემბერი</span>
+          </article>
+
+          <article class="season-card winter">
+            <span class="season-number">04 / WINTER</span>
+            <span class="season-symbol">✧</span>
+            <h3>ზამთარი</h3>
+            <p>ფესვების დაცვა, ყინვის კონტროლი და დასვენება.</p>
+            <span class="season-period">დეკემბერი — თებერვალი</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- CHECKLIST -->
+      <section class="checklist-section">
+        <div class="checklist-content">
+          <div class="section-label">
+            <span>05</span> / ყოველდღიური მონიტორინგი
+          </div>
+
+          <h2>
+            დააკვირდი.<br />
+            <em>იზრუნე. გაზარდე.</em>
+          </h2>
+
+          <p>
+            ყოველდღიური დაკვირვება დაგეხმარება მცენარის საჭიროებების დროულად
+            აღმოჩენაში.
+          </p>
+
+          <div class="checklist" id="checklist">
+            <!-- დავალებები შეიქმნება JavaScript-ით -->
+          </div>
+
+          <div class="checklist-footer">
+            <span id="progressText">0 / 5 შესრულებულია</span>
+
+            <div class="progress-track">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="checklist-art">
+          <div class="checklist-orbit"></div>
+          <span class="checklist-art-symbol">✳</span>
+          <span class="checklist-art-text">GROW WITH CARE</span>
+          <span class="checklist-art-code">SYSTEM / 005</span>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="about-section section-padding" id="about">
+        <div class="about-mark">✳</div>
+
+        <div class="section-label"><span>06</span> / გზა მკვლევი</div>
+
+        <h2>
+          ბუნება არ არის მხოლოდ სანახავი.<br />
+          ის არის <em>შესასწავლი.</em>
+        </h2>
+
+        <p>
+          „გზა მკვლევი“ არის ციფრული სივრცე მათთვის, ვისაც სურს გაიგოს
+          მცენარეების ენა, შეისწავლოს ბუნების კანონები და ყოველდღიური ზრუნვა
+          ცოდნად აქციოს.
+        </p>
+
+        <div class="about-signature">
+          <span>THE FUTURE IS GREEN</span>
+          <span>EST. 2026</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <a href="#home" class="logo">
+        <span class="logo-symbol">✳</span>
+        <span>გზა მკვლევი<span class="logo-dot">.</span></span>
+      </a>
+
+      <span class="footer-note"> ბუნების ცოდნა მომავლისთვის. </span>
+
+      <span class="footer-year">© 2026 / BOTANICAL LAB</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
